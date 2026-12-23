@@ -1,0 +1,260 @@
+:root{
+  --border-bottom: 1px solid #353535;
+  --primary-color: #555;
+  --main-color: #fff;
+  --active-color: #000;
+  --nav-color: #ffffff12;
+  --box-shadow: 0 1px 10px;
+}
+
+.heading{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  letter-spacing: 2px;
+  font-size: 300%;
+  text-align: center;
+}
+
+.navbar {
+  position: fixed;
+  z-index: 100;
+  width: 100%;
+  padding: 1.25rem 0;
+  box-shadow: var(--box-shadow);
+  backdrop-filter: blur(10px);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  color: var(--primary-color) !important;
+  margin: 0 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--active-color)!important;
+}
+
+.navbar-toggler {
+  border: none;
+  box-shadow: none !important;
+}
+
+.hero {
+  position: relative;
+  height: 85vh;
+  min-height: 420px;
+  background-color: var(--active-color);
+}
+
+.hero .carousel,
+.hero .carousel-inner,
+.hero .carousel-item {
+  height: 100%;
+}
+
+.hero .carousel-item img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  opacity: 60%;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  pointer-events: none;
+  text-align: center;
+}
+.hero-content .btn { pointer-events: auto; }
+.hero-content h1 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-size: clamp(2rem, 6vw, 4rem);
+}
+
+.carousel-indicators,
+.carousel-control-prev,
+.carousel-control-next { z-index: 3; }
+.carousel-indicators [data-bs-target] {
+  width: 28px;
+  height: 3px;
+  border: 0;
+}
+
+/* LANDING */
+
+.landing{
+  height: 100vh;
+}
+
+.landing video{
+  height:100vh;
+}
+
+.video-hero__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.621),
+    rgba(0, 0, 0, 0.6)
+  );
+  z-index: 10;
+}
+
+.video-hero__content {
+  position: relative;
+  z-index: 11;
+  height: 100%;
+  color: var(--main-color) ;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+}
+
+.video-hero__eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-bottom: 0.5rem;
+}
+
+.video-hero__title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-size: clamp(2.5rem, 9vw, 6rem);
+  margin-bottom: 1rem;
+}
+
+.video-hero__subtitle {
+  max-width: 520px;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+}
+
+.video-hero__caption {
+  position: absolute;
+  z-index: 2;
+  left: 1.5rem;
+  bottom: 1.25rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-hero__video { display: none; }
+  .video-hero {
+    background: url('/public/videos/Fashioner.jpg') center / cover no-repeat;
+  }
+}
+
+.site-footer {
+  background: #0a0a0c;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 4rem 0 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.9rem;
+}
+
+.footer-brand {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.footer-text {
+  max-width: 320px;
+  line-height: 1.6;
+}
+
+.footer-heading {
+  color: #fff;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.site-footer ul li { margin-bottom: 0.5rem; }
+
+.site-footer a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.site-footer a:hover { color: #fff; }
+
+.footer-bottom {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.item-card{
+  padding: 1rem;
+  padding-top: 6rem;
+}
+
+.card{
+  width: 18rem;
+  overflow: hidden;
+  text-align: center;
+}
+
+.card img{
+  opacity: 90%;
+  scale: 1.05;
+}
+
+.card img:hover{
+  opacity: 100%;
+  scale: 1.03;
+  transition: 0.5s ease-in-out;
+}
+
+.card-wrapper{
+  padding: 2rem;
+  margin: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
